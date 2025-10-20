@@ -1,0 +1,68 @@
+body{
+    margin: 0;
+    padding: 0;
+}   
+
+#body1{
+    background-image: url("./images/home-bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif   ;
+    display: flex;  
+    justify-content: center;
+    align-items: center;
+}
+
+.form-container{
+    width: 600px;
+    height: 700px;
+    background-color: rgba(255, 255, 255, 0.349);
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid rgb(255, 255, 255);
+    position: relative;
+}
+.form-heading{
+    font-size: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    font-weight: bold;
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);    
+    color:#05363D;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10%;
+    
+
+}
+.links > a{
+        width: 300px;
+        height: 30px;
+        font-size: 24px;
+        border: 1px solid #05363D ;
+        font-weight: bold;
+        border-radius: 25px;
+        text-align: center;
+        text-decoration: none;
+        padding: 10px;
+        color: #05363D;
+        vertical-align: middle;
+        
+}
+.links > a:hover{
+background-color: #0e4b55;
+color: white;
+border: none;
+transition: 0.5s;
+}
+
